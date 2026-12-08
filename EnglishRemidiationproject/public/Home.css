@@ -1,0 +1,159 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(
+        90deg,
+        #fce4ec 50%,
+        #f9e8ef 50%
+    );
+    color: #754456;
+}
+
+header {
+    text-align: center;
+    background: #fff7f9;
+    padding: 30px 20px;
+    border-bottom: 1px solid #edc6d6;
+}
+
+.Logo img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.Logo p {
+    margin-top: 2px;
+    margin-bottom: 0;
+    font-style: italic;
+    color: #b85c7a;
+}
+
+.Logo h1 {
+    margin-top: 2px;
+    font-size: 2rem;
+    color: #b85c7a;
+}
+
+nav {
+    margin-top: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #754456;
+    margin: 5px;
+    padding: 8px 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+nav a:hover,
+.Sections {
+    background: #d98ba8;
+    color: white;
+}
+
+.Intro {
+    width: 90%;
+    max-width: 650px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(160, 75, 110, 0.12);
+}
+
+.Intro h2 {
+    margin-bottom: 15px;
+    color: #b85c7a;
+}
+
+.Intro p {
+    line-height: 1.6;
+}
+
+.Mascots {
+    text-align: center;
+    margin: 40px 0 20px;
+}
+
+.Mascot {
+    width: 90%;
+    max-width: 500px;
+    margin: auto;
+    background: #f4c6d7;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.Mascots {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.Mascot {
+    width: fit-content;
+    max-width: 90%;
+    margin: 10px auto;
+    background: #f4c6d7;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.mascot {
+    display: block;
+    width: 280px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
+}
+.baby-label {
+    color: #b85c7a;
+    font-weight: bold;
+    font-style: italic;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+/* Benefits */
+
+.Benefits {
+    width: 95%;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #f4c6d7;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.MorePics {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.MorePic {
+    width: 200px;
+}
+
+.MorePic img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
